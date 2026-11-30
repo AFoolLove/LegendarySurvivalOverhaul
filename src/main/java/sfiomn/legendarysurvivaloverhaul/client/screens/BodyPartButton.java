@@ -75,7 +75,7 @@ public class BodyPartButton extends Button
             if (healthRatio <= 0)
             {
                 result = DEAD;
-            } else if (healthRatio < 0.66)
+            } else if (healthRatio < 1)
             {
                 result = WOUNDED;
             } else
